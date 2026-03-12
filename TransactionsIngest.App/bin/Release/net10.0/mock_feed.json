@@ -1,0 +1,42 @@
+[
+  {
+    "transactionId": "T-1001",
+    "cardNumber": "4111111111111111",
+    "locationCode": "STO-01",
+    "productName": "Wireless Mouse",
+    "amount": 19.99,
+    "timestamp": "2026-03-12T06:00:00Z"
+  },
+  {
+    "transactionId": "T-1002",
+    "cardNumber": "4000000000000002",
+    "locationCode": "STO-02",
+    "productName": "USB-C Cable",
+    "amount": 25.00,
+    "timestamp": "2026-03-12T04:30:00Z"
+  },
+  {
+    "transactionId": "T-1003",
+    "cardNumber": "5500000000000004",
+    "locationCode": "STO-01",
+    "productName": "HDMI Adapter",
+    "amount": 14.99,
+    "timestamp": "2026-03-12T02:15:00Z"
+  },
+  {
+    "transactionId": "T-1004",
+    "cardNumber": "378282246310005",
+    "locationCode": "STO-03",
+    "productName": "Laptop Stand",
+    "amount": 45.00,
+    "timestamp": "2026-03-11T22:00:00Z"
+  },
+  {
+    "transactionId": "T-1005",
+    "cardNumber": "6011111111111117",
+    "locationCode": "STO-02",
+    "productName": "Keyboard Cover",
+    "amount": 12.50,
+    "timestamp": "2026-03-11T20:45:00Z"
+  }
+]
